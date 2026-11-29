@@ -7,5 +7,5 @@ A local CLI for storing and reading encrypted messages in PNG images.
 cargo run -- inspect image.png
 ```
 
-The `inspect` command reads the PNG header and prints the image dimensions.
+The `inspect` command prints the image dimensions, checks chunk CRCs, and reports whether any bytes follow the PNG end marker (`IEND`).
 It opens the input file in read-only mode.
