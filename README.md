@@ -1,4 +1,7 @@
 # png-message
+
+<img src="logo.png" alt="Sobre con una tarjeta PNG y un candado rojo" width="128">
+
 A local CLI for storing and reading encrypted messages in PNG images.
 
 ## Usage
