@@ -32,3 +32,10 @@ message later.
 ```bash
 cargo test --locked
 ```
+
+## License
+
+Copyright © 2026 lnn882700-code
+
+`png-message` is licensed under the GNU General Public License,
+version 3 only. See [LICENSE](LICENSE) for the full text.
